@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles following design system */
+:root {
+  --primary: hsl(212, 81%, 51%);
+  --accent: hsl(183, 73%, 44%);
+  --bg-primary: hsl(0, 0%, 98%);
+  --surface: hsl(0, 0%, 100%);
+  --text-primary: hsl(0, 0%, 10%);
+  --text-secondary: hsl(0, 0%, 30%);
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.display {
+  @apply text-5xl font-bold;
+}
+
+.heading1 {
+  @apply text-3xl font-semibold;
+}
+
+.body {
+  @apply text-base leading-7;
+}
